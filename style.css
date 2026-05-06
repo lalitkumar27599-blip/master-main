@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    background: linear-gradient(to bottom, #2daae1, #1b6ca8); /* Blue Gradient */
+    color: white;
+    padding: 40px 10% 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 { font-size: 40px; margin: 0; }
+.logo span { color: #d4e157; } /* Yellowish color */
+
+.nav-links a {
+    background: white;
+    color: #1b6ca8;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 2px;
+    font-weight: bold;
+}
